@@ -6,4 +6,5 @@
 - 문의: big140730@gmail.com
 - 샘플 PDF: assets/infosec_sample.pdf (오파스넷 KOSDAQ 173130 공개 데이터 1장)
 - OG 이미지: assets/og.png (1200×630)
+- 엑셀 템플릿: assets/2027_infosec_reconciliation_template.xlsx (5개 시트 — 사용안내·투자액·전담인력·자산대사·6/30 체크리스트, 수식 자동 계산)
 - 법적 경계: 사전점검 확인서 발급·공식 인증 대행이 아닌 앞단의 산정 근거·대사표 준비 작업입니다.
